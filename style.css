@@ -22,7 +22,7 @@ color:white;
 }
 
 .logo{
-color:#ff7b00;
+color:#00ff11;
 }
 
 .nav-links{
@@ -40,7 +40,7 @@ color:white;
 }
 
 .nav-links a:hover{
-color:#ff7b00;
+color:#00ff11;
 }
 
 /* Hero */
@@ -69,9 +69,9 @@ font-size:50px;
 .hero button{
 margin-top:20px;
 padding:12px 30px;
-background:#ff7b00;
+background:#00ff11;
 border:none;
-color:white;
+color:rgb(255, 255, 255);
 cursor:pointer;
 }
 
@@ -124,7 +124,7 @@ border-radius:10px;
 .animal button{
 margin-top:10px;
 padding:10px;
-background:#ff7b00;
+background:#00ff11;
 border:none;
 color:white;
 cursor:pointer;
@@ -139,7 +139,7 @@ margin-top:20px;
 .donation-buttons button{
 margin:10px;
 padding:12px 25px;
-background:#ff7b00;
+background:#00ff11;
 border:none;
 color:white;
 cursor:pointer;
@@ -163,7 +163,7 @@ border:1px solid #ccc;
 
 button{
 padding:10px;
-background:#ff7b00;
+background:#00ff11;
 border:none;
 color:white;
 }
